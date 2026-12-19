@@ -1,0 +1,19 @@
+{
+  "name": "Wanna Be Rich? | Asset Ledger",
+  "short_name": "Wanna Be Rich?",
+  "description": "스마트 AI 자산관리 가계부",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
