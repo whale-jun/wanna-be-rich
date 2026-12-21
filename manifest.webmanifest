@@ -1,12 +1,12 @@
 {
-  "name": "Wanna Be Rich? | Asset Ledger",
-  "short_name": "Wanna Be Rich?",
+  "name": "Be Rich | 스마트 가계부",
+  "short_name": "Be Rich",
   "description": "스마트 AI 자산관리 가계부",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#020617",
-  "theme_color": "#020617",
+  "background_color": "#f6f6f4",
+  "theme_color": "#f6f6f4",
   "lang": "ko",
   "icons": [
     {
